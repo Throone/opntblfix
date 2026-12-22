@@ -1,0 +1,7 @@
+# URL templates for each booking platform.
+# Placeholders: {party}, {date}, {time}
+# Keep the quotes around each URL.
+
+opentable:
+  name: OpenTable
+  url: "https://www.opentable.com/s?dateTime={date}T{time}&covers={party}&latitude=39.18627889375&longitude=-106.823055303125&searchCenterType=neighborhood&searchedLocationName=Aspen&shouldUseLatLongSearch=true"
